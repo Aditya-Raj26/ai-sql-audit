@@ -1,0 +1,29 @@
+# Raw Olist Kaggle datasets (keep folder structure, ignore large CSVs/archives)
+data/*.csv
+data/*.zip
+!validation/olist_validation_log.csv
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# DuckDB local database files (if you switch from :memory: to disk)
+*.duckdb
+*.duckdb.wal
+
+# Environment variables & secrets (e.g., Kaggle API keys)
+.env
+kaggle.json
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# macOS & IDE files
+.DS_Store
+.vscode/
+.idea/

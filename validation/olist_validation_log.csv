@@ -1,0 +1,6 @@
+Query_ID,Business_Question,AI_Error_Type,AI_Output,Audited_Output,Pandas_Ground_Truth,AI_Error_%,Audit_Status
+Q01,Repeat Customer Rate (%),Wrong Entity Key (customer_id),0.0,3.0,3.0,-100.00%,PASS
+Q02,Delivered Payment Revenue ($),Fan-Out Join (Items x Payments),19776160.44,15422461.77,15422461.77,+28.23%,PASS
+Q03,Category Item Revenue ($),Silent INNER JOIN Drop (NULL Categories),13045530.9,13221498.11,13221498.11,-1.33%,PASS
+Q04,Total Customers Mapped (Rows),Many-to-Many Geolocation Explosion,15083455.0,99441.0,99441.0,+15068.25%,PASS
+Q05,Delivered Gross Revenue ($),Unfiltered Canceled/Unavailable Orders,15843553.24,15419773.75,15419773.75,+2.75%,PASS
